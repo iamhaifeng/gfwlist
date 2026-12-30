@@ -32,6 +32,7 @@ trojan-gfw.github.io
 ||qbittorrent.org
 ||greasyfork.org
 ||schwab.com
+||chatgpt.com
 
 !----币圈------
 ||honeyswap.org
